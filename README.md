@@ -16,8 +16,8 @@
 
 ---
 
-> **Bachelor's thesis project** — Gazi University, Faculty of Technology, Department of Electrical & Electronics Engineering, January 2026  
-> **Authors:** Muhammed Ali Yıldırım, Mohamedou Mohamedhen Vall  
+> **Bachelor's thesis project** — Gazi University, Department of Electrical & Electronics Engineering, January 2026  
+> **Authors:** Mohamedou Mohamedhen Vall, Muhammed Ali Yıldırım  
 > **Advisor:** Assoc. Prof. Dr. Ayşe Demirhan
 
 ---
