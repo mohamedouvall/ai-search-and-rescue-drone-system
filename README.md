@@ -543,6 +543,6 @@ Electrical & Electronics Engineering · Gazi University · 2026
 
 <br>
 
-**Co-author:** [Muhammed Ali Yıldırım]()
+**Co-author:** [Muhammed Ali Yıldırım]
 
 </div>
